@@ -92,7 +92,7 @@ body {
     min-height: 550px;
     background:
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
-        url("images/NB1.jpg");
+        url("NB1.jpg");
 
     background-size: cover;
     background-position: center;
